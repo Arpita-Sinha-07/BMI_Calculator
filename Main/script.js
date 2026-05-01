@@ -10,14 +10,14 @@ form.addEventListener('submit',function(e)
 
   const results = document.querySelector('#results');
 
-  if(height === '' || height < 0 || isNaN(height))
+  if(height === '' || height <= 0 || isNaN(height))
   {
-    results.innerHTML = `please give a valid height ${height}`;
+    results.innerHTML = `please give a valid height instead of ${height}`;
   }
 
-  else if(weight === '' || weight < 0 || isNaN(weight))
+  else if(weight === '' || weight <= 0 || isNaN(weight))
   {
-    results.innerHTML = `please give a valid weight ${weight}`;
+    results.innerHTML = `please give a valid weight instead of ${weight}`;
   }
 
   else{
