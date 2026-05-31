@@ -424,7 +424,5 @@ This project is open source and available under the MIT License.
 
 ### Made with ❤️ by Arpita Sinha
 
-![GitHub stars](https://img.shields.io/github/stars/Arpita-Sinha-07/BMI_Calculator?style=social)
-![GitHub forks](https://img.shields.io/github/forks/Arpita-Sinha-07/BMI_Calculator?style=social)
 
 </div>
